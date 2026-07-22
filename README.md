@@ -25,16 +25,16 @@ The default Bayes card uses `prior=0.1`, `sensitivity=0.9`, and `falsePositive=0
 
 ## Cards
 
-| Card | Calculation |
-| --- | --- |
-| Bisection method | Bracketed approximation of √2 |
-| Shortest path | Dijkstra relaxation on a deterministic graph |
-| Bayesian update | Posterior after positive evidence |
-| Fourier decomposition | DFT magnitude spectrum |
-| Logistic growth | Bounded population model |
-| 2×2 determinant | Signed area scale |
-| Newton square root | Iterative root approximation |
-| Monte Carlo π | Seeded quarter-circle estimate |
+| Card                  | Calculation                                  |
+| --------------------- | -------------------------------------------- |
+| Bisection method      | Bracketed approximation of √2                |
+| Shortest path         | Dijkstra relaxation on a deterministic graph |
+| Bayesian update       | Posterior after positive evidence            |
+| Fourier decomposition | DFT magnitude spectrum                       |
+| Logistic growth       | Bounded population model                     |
+| 2×2 determinant       | Signed area scale                            |
+| Newton square root    | Iterative root approximation                 |
+| Monte Carlo π         | Seeded quarter-circle estimate               |
 
 ## Use, share, and embed
 

@@ -1,4 +1,4 @@
-import { z } from 'zod';
+import { z } from "zod";
 
 export const parameterSchema = z.object({
   key: z.string().regex(/^[a-z][a-zA-Z0-9]*$/),
@@ -27,18 +27,31 @@ export type Computation = {
   detail: string;
   points: Point[];
 };
-export type Demo = CardDefinition & { compute: (state: ParameterState) => Computation };
+export type Demo = CardDefinition & {
+  compute: (state: ParameterState) => Computation;
+};
 
 export function defaultState(card: CardDefinition): ParameterState {
-  return Object.fromEntries(card.parameters.map((parameter) => [parameter.key, parameter.default]));
+  return Object.fromEntries(
+    card.parameters.map((parameter) => [parameter.key, parameter.default]),
+  );
 }
 
-export function validateState(card: CardDefinition, state: ParameterState): ParameterState {
+export function validateState(
+  card: CardDefinition,
+  state: ParameterState,
+): ParameterState {
   const output: ParameterState = {};
   for (const parameter of card.parameters) {
     const value = state[parameter.key];
-    if (!Number.isFinite(value) || value < parameter.min || value > parameter.max) {
-      throw new RangeError(`${parameter.label} must be between ${parameter.min} and ${parameter.max}`);
+    if (
+      !Number.isFinite(value) ||
+      value < parameter.min ||
+      value > parameter.max
+    ) {
+      throw new RangeError(
+        `${parameter.label} must be between ${parameter.min} and ${parameter.max}`,
+      );
     }
     output[parameter.key] = value;
   }

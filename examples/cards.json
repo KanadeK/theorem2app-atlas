@@ -1,10 +1,251 @@
 [
-  {"id":"bisection","title":"Bisection method","formula":"f(x)=x^2-2","explanation":"Halve a bracketed interval to approximate √2.","parameters":[{"key":"left","label":"Left bound","min":0,"max":1.4,"step":0.1,"default":0},{"key":"right","label":"Right bound","min":1.5,"max":4,"step":0.1,"default":2},{"key":"precision","label":"Decimal precision","min":1,"max":8,"step":1,"default":5}]},
-  {"id":"shortest-path","title":"Shortest path","formula":"d(v)=min(d(u)+w(u,v))","explanation":"Dijkstra relaxation on a deterministic teaching graph.","parameters":[{"key":"nodes","label":"Nodes","min":3,"max":12,"step":1,"default":8},{"key":"start","label":"Start","min":0,"max":2,"step":1,"default":0},{"key":"end","label":"End","min":3,"max":11,"step":1,"default":7}]},
-  {"id":"bayes","title":"Bayesian update","formula":"P(H|E)=P(E|H)P(H)/P(E)","explanation":"Update belief after a positive test.","parameters":[{"key":"prior","label":"Prior","min":0.01,"max":0.99,"step":0.01,"default":0.1},{"key":"sensitivity","label":"Sensitivity","min":0.01,"max":1,"step":0.01,"default":0.9},{"key":"falsePositive","label":"False-positive rate","min":0.01,"max":0.99,"step":0.01,"default":0.1}]},
-  {"id":"fourier","title":"Fourier decomposition","formula":"X_k=Σx_ne^{-2πikn/N}","explanation":"A discrete Fourier transform exposes frequencies.","parameters":[{"key":"frequency","label":"Signal frequency","min":1,"max":6,"step":1,"default":2},{"key":"amplitude","label":"Amplitude","min":0.2,"max":2,"step":0.1,"default":1}]},
-  {"id":"logistic","title":"Logistic growth","formula":"P(t)=K/(1+((K-P₀)/P₀)e^{-rt})","explanation":"Model bounded growth toward a carrying capacity.","parameters":[{"key":"initial","label":"Initial population","min":1,"max":90,"step":1,"default":10},{"key":"capacity","label":"Carrying capacity","min":20,"max":200,"step":1,"default":100},{"key":"rate","label":"Growth rate","min":0.05,"max":2,"step":0.05,"default":0.4},{"key":"time","label":"Time","min":0,"max":20,"step":1,"default":8}]},
-  {"id":"determinant","title":"2×2 determinant","formula":"det(A)=ad-bc","explanation":"The determinant measures signed area scaling.","parameters":[{"key":"a","label":"a","min":-5,"max":5,"step":1,"default":2},{"key":"b","label":"b","min":-5,"max":5,"step":1,"default":1},{"key":"c","label":"c","min":-5,"max":5,"step":1,"default":1},{"key":"d","label":"d","min":-5,"max":5,"step":1,"default":3}]},
-  {"id":"newton","title":"Newton square root","formula":"x_{n+1}=(x_n+S/x_n)/2","explanation":"Newton iteration converges quickly to a square root.","parameters":[{"key":"value","label":"S","min":1,"max":100,"step":1,"default":10},{"key":"guess","label":"Initial guess","min":0.1,"max":30,"step":0.1,"default":5},{"key":"iterations","label":"Iterations","min":1,"max":12,"step":1,"default":5}]},
-  {"id":"monte-carlo-pi","title":"Monte Carlo π","formula":"π≈4·inside/N","explanation":"A seeded sample estimates quarter-circle area.","parameters":[{"key":"samples","label":"Samples","min":10,"max":5000,"step":10,"default":1000},{"key":"seed","label":"Seed","min":1,"max":999,"step":1,"default":42}]}
+  {
+    "id": "bisection",
+    "title": "Bisection method",
+    "formula": "f(x)=x^2-2",
+    "explanation": "Halve a bracketed interval to approximate √2.",
+    "parameters": [
+      {
+        "key": "left",
+        "label": "Left bound",
+        "min": 0,
+        "max": 1.4,
+        "step": 0.1,
+        "default": 0
+      },
+      {
+        "key": "right",
+        "label": "Right bound",
+        "min": 1.5,
+        "max": 4,
+        "step": 0.1,
+        "default": 2
+      },
+      {
+        "key": "precision",
+        "label": "Decimal precision",
+        "min": 1,
+        "max": 8,
+        "step": 1,
+        "default": 5
+      }
+    ]
+  },
+  {
+    "id": "shortest-path",
+    "title": "Shortest path",
+    "formula": "d(v)=min(d(u)+w(u,v))",
+    "explanation": "Dijkstra relaxation on a deterministic teaching graph.",
+    "parameters": [
+      {
+        "key": "nodes",
+        "label": "Nodes",
+        "min": 3,
+        "max": 12,
+        "step": 1,
+        "default": 8
+      },
+      {
+        "key": "start",
+        "label": "Start",
+        "min": 0,
+        "max": 2,
+        "step": 1,
+        "default": 0
+      },
+      {
+        "key": "end",
+        "label": "End",
+        "min": 3,
+        "max": 11,
+        "step": 1,
+        "default": 7
+      }
+    ]
+  },
+  {
+    "id": "bayes",
+    "title": "Bayesian update",
+    "formula": "P(H|E)=P(E|H)P(H)/P(E)",
+    "explanation": "Update belief after a positive test.",
+    "parameters": [
+      {
+        "key": "prior",
+        "label": "Prior",
+        "min": 0.01,
+        "max": 0.99,
+        "step": 0.01,
+        "default": 0.1
+      },
+      {
+        "key": "sensitivity",
+        "label": "Sensitivity",
+        "min": 0.01,
+        "max": 1,
+        "step": 0.01,
+        "default": 0.9
+      },
+      {
+        "key": "falsePositive",
+        "label": "False-positive rate",
+        "min": 0.01,
+        "max": 0.99,
+        "step": 0.01,
+        "default": 0.1
+      }
+    ]
+  },
+  {
+    "id": "fourier",
+    "title": "Fourier decomposition",
+    "formula": "X_k=Σx_ne^{-2πikn/N}",
+    "explanation": "A discrete Fourier transform exposes frequencies.",
+    "parameters": [
+      {
+        "key": "frequency",
+        "label": "Signal frequency",
+        "min": 1,
+        "max": 6,
+        "step": 1,
+        "default": 2
+      },
+      {
+        "key": "amplitude",
+        "label": "Amplitude",
+        "min": 0.2,
+        "max": 2,
+        "step": 0.1,
+        "default": 1
+      }
+    ]
+  },
+  {
+    "id": "logistic",
+    "title": "Logistic growth",
+    "formula": "P(t)=K/(1+((K-P₀)/P₀)e^{-rt})",
+    "explanation": "Model bounded growth toward a carrying capacity.",
+    "parameters": [
+      {
+        "key": "initial",
+        "label": "Initial population",
+        "min": 1,
+        "max": 90,
+        "step": 1,
+        "default": 10
+      },
+      {
+        "key": "capacity",
+        "label": "Carrying capacity",
+        "min": 20,
+        "max": 200,
+        "step": 1,
+        "default": 100
+      },
+      {
+        "key": "rate",
+        "label": "Growth rate",
+        "min": 0.05,
+        "max": 2,
+        "step": 0.05,
+        "default": 0.4
+      },
+      {
+        "key": "time",
+        "label": "Time",
+        "min": 0,
+        "max": 20,
+        "step": 1,
+        "default": 8
+      }
+    ]
+  },
+  {
+    "id": "determinant",
+    "title": "2×2 determinant",
+    "formula": "det(A)=ad-bc",
+    "explanation": "The determinant measures signed area scaling.",
+    "parameters": [
+      {
+        "key": "a",
+        "label": "a",
+        "min": -5,
+        "max": 5,
+        "step": 1,
+        "default": 2
+      },
+      {
+        "key": "b",
+        "label": "b",
+        "min": -5,
+        "max": 5,
+        "step": 1,
+        "default": 1
+      },
+      {
+        "key": "c",
+        "label": "c",
+        "min": -5,
+        "max": 5,
+        "step": 1,
+        "default": 1
+      },
+      { "key": "d", "label": "d", "min": -5, "max": 5, "step": 1, "default": 3 }
+    ]
+  },
+  {
+    "id": "newton",
+    "title": "Newton square root",
+    "formula": "x_{n+1}=(x_n+S/x_n)/2",
+    "explanation": "Newton iteration converges quickly to a square root.",
+    "parameters": [
+      {
+        "key": "value",
+        "label": "S",
+        "min": 1,
+        "max": 100,
+        "step": 1,
+        "default": 10
+      },
+      {
+        "key": "guess",
+        "label": "Initial guess",
+        "min": 0.1,
+        "max": 30,
+        "step": 0.1,
+        "default": 5
+      },
+      {
+        "key": "iterations",
+        "label": "Iterations",
+        "min": 1,
+        "max": 12,
+        "step": 1,
+        "default": 5
+      }
+    ]
+  },
+  {
+    "id": "monte-carlo-pi",
+    "title": "Monte Carlo π",
+    "formula": "π≈4·inside/N",
+    "explanation": "A seeded sample estimates quarter-circle area.",
+    "parameters": [
+      {
+        "key": "samples",
+        "label": "Samples",
+        "min": 10,
+        "max": 5000,
+        "step": 10,
+        "default": 1000
+      },
+      {
+        "key": "seed",
+        "label": "Seed",
+        "min": 1,
+        "max": 999,
+        "step": 1,
+        "default": 42
+      }
+    ]
+  }
 ]
