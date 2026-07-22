@@ -1,0 +1,24 @@
+name: Bug report
+description: Report a reproducible Atlas defect
+title: "bug: "
+labels: [bug]
+body:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Include the selected card, parameter values, and observed result.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected mathematical or interface result
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Atlas version and browser
+    validations:
+      required: true
