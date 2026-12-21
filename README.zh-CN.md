@@ -36,4 +36,4 @@ npm run package
 
 公开仓库抽样检索未发现同名且高度同构的活跃项目。Atlas 的差异点是统一 schema、浏览器本地计算、可还原分享状态、嵌入与逐卡数学测试的组合。详细对比见 [COMPETITOR_SCAN.md](docs/COMPETITOR_SCAN.md)。
 
-欢迎阅读 [贡献指南](CONTRIBUTING.md) 后参与改进；项目采用 [MIT](LICENSE) 协议。
+欢迎阅读 [贡献指南](CONTRIBUTING.md) 后参与改进；项目采用 [MITNC-1.0](LICENSE) 协议。

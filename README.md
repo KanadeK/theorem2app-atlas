@@ -1,6 +1,6 @@
 # Theorem2App Atlas
 
-[![CI](https://github.com/KanadeK/theorem2app-atlas/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/theorem2app-atlas/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![Release](https://img.shields.io/github/v/release/KanadeK/theorem2app-atlas)](https://github.com/KanadeK/theorem2app-atlas/releases)
+[![CI](https://github.com/KanadeK/theorem2app-atlas/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/theorem2app-atlas/actions/workflows/ci.yml) [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE) [![Release](https://img.shields.io/github/v/release/KanadeK/theorem2app-atlas)](https://github.com/KanadeK/theorem2app-atlas/releases)
 
 **Theorem2App Atlas turns mathematical and algorithmic ideas into interactive, embeddable, testable concept cards.** It is useful when a formula should be explored rather than merely displayed.
 
